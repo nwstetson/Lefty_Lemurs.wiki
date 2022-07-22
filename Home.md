@@ -1,3 +1,3 @@
 Welcome to the Lefty_Lemurs wiki!
 
-Here you can more about my project, including getting to know the lemurs!
+Here you can learn more about my project, including getting to know the lemurs!
