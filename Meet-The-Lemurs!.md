@@ -7,6 +7,7 @@ Here is a picture of Carolina (left) and Rico (right)
 <img src="https://user-images.githubusercontent.com/74690045/180519176-99566c8f-517c-4b85-b592-95a7ee0b0da3.jpg" width="300">
 
 
+
 Next, are the ring-tailed lemurs! The ring-tailed lemurs in my study were Sophia and Randy (NHE 2), and Sierra Mist and Licinius (NHE 8).
 
 Here is a picture of Licinius
@@ -14,7 +15,8 @@ Here is a picture of Licinius
 <img src="https://user-images.githubusercontent.com/74690045/180519208-f9f4b712-300e-41aa-a67d-0d015e808c7f.jpg" width="300">
 
 
-Finally, are the Coquerel's sifaka! The sifaka in my study were Furia and Thrax (NHE 9) and Gisela and Rupert (NHE 6). Part way through my study, Gisela and Rupert got moved to live in an indoor enclosure.
+
+Finally, are the Coquerel's sifakas! The sifaka in my study were Furia and Thrax (NHE 9) and Gisela and Rupert (NHE 6). Part way through my study, Gisela and Rupert got moved to live in an indoor enclosure.
 
 Here is a picture of Furia (left) and Thrax (right)
 
