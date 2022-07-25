@@ -8,4 +8,6 @@ Dividing up tasks between hands might allow our brains to specialize better. Whe
 
 Lemurs are primates that evolved before humans (branching off from the other primates 63 million years ago) and can give us a [glimpse](https://www.science.org/doi/10.1126/science.275.5301.797) into what our ancestors may have been like. Therefore, by studying limb preference in lemurs, we can better understand the “why”, “how”, and “when” handedness and its variation between individuals and populations evolved.
 
+***
+
 Next, let's [meet the lemurs!](https://github.com/kstets/Lefty_Lemurs/wiki/Meet-The-Lemurs!)
