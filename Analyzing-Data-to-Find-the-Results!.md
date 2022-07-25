@@ -5,3 +5,6 @@ You can look through the document of me cleaning and analyzing the data [here](h
 Some of the data in my spreadsheet had to be removed. For example, sometimes I recorded behaviors not listed in my ethogram or forgot to record which limb the lemur used. I also categorized the data into different "tasks" (for example, I grouped walking and leaping as "locomotion" tasks). There were even some typos I made that I had to fix. The process of organizing and taking out unusable data is called "data cleaning". I cleaned up the data using both RStudio and Google Sheets until I finally got a shorter, more organized [spreadsheet](https://github.com/kstets/Lefty_Lemurs/blob/main/LeftyLemurs_Clean.csv) that was ready for analysis.
 
 Once the data were cleaned, I analyzed them in RStudio. This allowed me to make some interesting graphs and perform statistical tests to see how likely it is that the results I got were just by chance. The data cleaning and analysis [document](https://github.com/kstets/Lefty_Lemurs/blob/main/LeftyLemurs.html) has everything I did, but here are some highlights:
+[put highlights here]
+
+I had a hard time figuring out how to do all the statistics I wanted in RStudio, so I also did some statistical tests in a software called JMP. Here is what I got out of that:
