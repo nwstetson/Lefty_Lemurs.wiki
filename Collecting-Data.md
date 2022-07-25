@@ -23,7 +23,7 @@ SM | Scent-marking | Rubbing scent glands against another individual, self, obje
 I also recorded which limb the lemur used when doing the behavior:
 
 Abbreviation | Behavior | Description |
--- | -- | -- | --
+-- | -- | --
 LF | Left foot | Individual uses left foot |  
 LH | Left hand | Individual uses left hand |  
 RF | Right foot | Individual uses right foot |  
