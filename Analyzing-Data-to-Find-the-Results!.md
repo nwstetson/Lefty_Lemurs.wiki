@@ -8,3 +8,7 @@ Once the data were cleaned, I analyzed them in RStudio. This allowed me to make 
 [put highlights here]
 
 I had a hard time figuring out how to do all the statistics I wanted in RStudio, so I also did some statistical tests in a software called JMP. Here is what I got out of that: [summarize JMP results]
+
+***
+
+Overall, I think there is a lot I could have done differently with this project. Here is my [discussion](https://github.com/kstets/Lefty_Lemurs/wiki/Discussion) of what I got out of this and what I would change.
