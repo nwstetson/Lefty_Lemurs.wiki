@@ -7,4 +7,4 @@ Some of the data in my spreadsheet had to be removed. For example, sometimes I r
 Once the data were cleaned, I analyzed them in RStudio. This allowed me to make some interesting graphs and perform statistical tests to see how likely it is that the results I got were just by chance. The data cleaning and analysis [document](https://github.com/kstets/Lefty_Lemurs/blob/main/LeftyLemurs.html) has everything I did, but here are some highlights:
 [put highlights here]
 
-I had a hard time figuring out how to do all the statistics I wanted in RStudio, so I also did some statistical tests in a software called JMP. Here is what I got out of that:
+I had a hard time figuring out how to do all the statistics I wanted in RStudio, so I also did some statistical tests in a software called JMP. Here is what I got out of that: [summarize JMP results]
