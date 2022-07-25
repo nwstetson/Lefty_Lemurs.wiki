@@ -1,11 +1,11 @@
-[Home](https://github.com/kstets/Lefty_Lemurs/wiki)
-***
-[Why Study Handedness in Lemurs?](https://github.com/kstets/Lefty_Lemurs/wiki/Why-Study-Handedness-in-Lemurs%3F)
-***
-[Meet The Lemurs!](https://github.com/kstets/Lefty_Lemurs/wiki/Meet-The-Lemurs!)
-***
-[Collecting the Data](https://github.com/kstets/Lefty_Lemurs/wiki/Collecting-the-Data)
-***
-[Analyzing Data to Find the Results!](https://github.com/kstets/Lefty_Lemurs/wiki/Analyzing-Data-to-Find-the-Results!)
-***
-[Discussion](https://github.com/kstets/Lefty_Lemurs/wiki/Discussion)
+[**Home**](https://github.com/kstets/Lefty_Lemurs/wiki)
+
+[**Why Study Handedness in Lemurs?**](https://github.com/kstets/Lefty_Lemurs/wiki/Why-Study-Handedness-in-Lemurs%3F)
+
+[**Meet The Lemurs!**](https://github.com/kstets/Lefty_Lemurs/wiki/Meet-The-Lemurs!)
+
+[**Collecting the Data**](https://github.com/kstets/Lefty_Lemurs/wiki/Collecting-the-Data)
+
+[**Analyzing Data to Find the Results!**](https://github.com/kstets/Lefty_Lemurs/wiki/Analyzing-Data-to-Find-the-Results!)
+
+[**Discussion**](https://github.com/kstets/Lefty_Lemurs/wiki/Discussion)
