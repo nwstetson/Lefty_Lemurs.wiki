@@ -1,1 +1,3 @@
-Once all the data were collected, the data spreadsheet was converted into a .CSV file and uploaded to RStudio (a statistics software). Data were cleaned in R and Google Sheets. I eliminated data where I was unsure of which limb was used, and data that did not contain any of the behaviors listed in the ethogram.
+Once all the data were collected and put into a spreadsheet, the spreadsheet was converted into a .CSV file and uploaded to a statistics software called RStudio.
+
+Some of the data had to be taken out. For example, sometimes I recorded behaviors not listed in my ethogram or forgot to record which limb the lemur used. I also categorized the data into different "tasks" (for example, I grouped walking and leaping as "locomotion" tasks). The process of organizing and taking out unusable data is called "data cleaning". I cleaned up the data using both RStudio and Google Sheets.
