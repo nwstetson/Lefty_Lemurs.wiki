@@ -6,16 +6,16 @@ Some of the data in my spreadsheet had to be removed. For example, sometimes I r
 
 Once the data were cleaned, I analyzed them in RStudio. This allowed me to make some interesting graphs and perform statistical tests to see how likely it is that the results I got were just by chance. The data cleaning and analysis [document](https://github.com/kstets/Lefty_Lemurs/blob/main/LeftyLemurs.html) has everything I did, but here are some highlights:
 
-Coquerel's sifakas grasp with the left hands more than ring-tailed and mongoose lemurs:  
+### Coquerel's sifakas grasp with the left hands more than ring-tailed and mongoose lemurs:  
 
 <img src="https://user-images.githubusercontent.com/74690045/180833217-dcb10e12-5cd4-44b4-94c9-3575fbf15090.png" width="400">  
 
 
-Male lemurs grasp more with their left hands than female lemurs: 
+### Male lemurs grasp more with their left hands than female lemurs: 
 
 <img src="https://user-images.githubusercontent.com/74690045/180832573-f1874432-e693-43c4-bddf-e627b4e74499.png" width="400">  
  
-Individual lemurs varied with which hand they used more, and 10/12 (83%) used their right hand more often than their left hand. Randy (a male ring-tailed lemur, only grasped with his right hand when I observed him!). Thrax (a male sifaka) and Sophia (a female ring-tailed lemur) were the only lemurs that made more left-hand grasps than right-hand grasps.
+### Individual lemurs varied with which hand they used more, and 10/12 (83%) used their right hand more often than their left hand. Randy (a male ring-tailed lemur, only grasped with his right hand when I observed him!). Thrax (a male sifaka) and Sophia (a female ring-tailed lemur) were the only lemurs that made more left-hand grasps than right-hand grasps:
 
 <img src ="https://user-images.githubusercontent.com/74690045/180834220-7222af73-ef4b-43fc-bf57-89c6507c5f32.png" width="400">
 
