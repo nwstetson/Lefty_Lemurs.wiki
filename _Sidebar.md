@@ -6,6 +6,6 @@
 
 [**Collecting the Data**](https://github.com/kstets/Lefty_Lemurs/wiki/Collecting-the-Data)
 
-[**Analyzing Data to Find the Results!**](https://github.com/kstets/Lefty_Lemurs/wiki/Analyzing-Data-to-Find-the-Results!)
+[**Analyzing Data to Find the Results!**](https://github.com/kstets/Lefty_Lemurs/wiki/Analyzing-the-Data-to-Find-the-Results!)
 
 [**Discussion**](https://github.com/kstets/Lefty_Lemurs/wiki/Discussion)
