@@ -1,8 +1,7 @@
 My project consisted of 12 lemurs at the Duke Lemur Center (6 male, 6 female), evenly split among 3 species. Because limb preference may be inherited, I selected lemurs that were not siblings, parent-child, or grandparent-grandchild.
 
-***
 
-First, are the mongoose lemurs (_Eulemur Mongoz_)! Mongoose lemurs are my favorite lemur species. The mongoose lemurs in my study were Carolina and Rico (NHE 1), and Maddie and Duggan (A-Wing).
+First up, are the mongoose lemurs (_Eulemur Mongoz_)! Mongoose lemurs are my favorite lemur species. The mongoose lemurs in my study were Carolina and Rico (NHE 1), and Maddie and Duggan (A-Wing).
 
 Here is a picture of Carolina (left) and Rico (right)
 
