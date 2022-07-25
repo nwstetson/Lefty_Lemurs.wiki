@@ -15,7 +15,6 @@ Here is a picture of Licinius
 <img src="https://user-images.githubusercontent.com/74690045/180519208-f9f4b712-300e-41aa-a67d-0d015e808c7f.jpg" width="300">
 
 
-***
 
 Finally, are the Coquerel's sifakas (_Propithecus Coquereli_)! The sifaka in my study were Furia and Thrax (NHE 9) and Gisela and Rupert (NHE 6). Part way through my study, Gisela and Rupert got moved to live in an indoor enclosure.
 
@@ -23,7 +22,6 @@ Here is a picture of Furia (left) and Thrax (right)
 
 <img src="https://user-images.githubusercontent.com/74690045/180519802-eb340199-c790-425d-9527-ec2ccbba460a.jpg" width="300">
 
-***
 
 Now, learn about how I [collected the data](https://github.com/kstets/Lefty_Lemurs/wiki/Collecting-the-Data)
 
