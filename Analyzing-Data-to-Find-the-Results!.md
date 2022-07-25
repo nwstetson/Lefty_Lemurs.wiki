@@ -1,0 +1,1 @@
+Once all the data were collected, the data spreadsheet was converted into a .CSV file and uploaded to RStudio (a statistics software). Data were cleaned in R and Google Sheets. I eliminated data where I was unsure of which limb was used, and data that did not contain any of the behaviors listed in the ethogram.
