@@ -33,4 +33,4 @@ RH | Right hand | Individual uses right hand |  
 
 ***
 
-After collecting the data, it's time to [analyze it](https://github.com/kstets/Lefty_Lemurs/wiki/Analyzing-Data-to-Find-the-Results!)!
+After collecting the data, it's time to [analyze it](https://github.com/kstets/Lefty_Lemurs/wiki/Analyzing-the-Data-to-Find-the-Results!)!
