@@ -1,8 +1,8 @@
-My project consisted of 12 lemurs at the Duke Lemur Center (6 male, 6 female), evenly split among 3 species (_Eulemur Mongoz_, _Lemur Catta_. _Propithecus Coquereli_). Because limb preference may be inherited, I selected lemurs that were not siblings, parent-child, or grandparent-grandchild.
+My project consisted of 12 lemurs at the Duke Lemur Center (6 male, 6 female), evenly split among 3 species (_Eulemur Mongoz_, _Lemur Catta_, _Propithecus Coquereli_). Because limb preference may be inherited, I selected lemurs that were not siblings, parent-child, or grandparent-grandchild.
 
 ***
 
-First, are the mongoose lemurs! Mongoose lemurs are my favorite lemur species. The mongoose lemurs in my study were Carolina and Rico (NHE 1), and Maddie and Duggan (A-Wing).
+First, are the mongoose lemurs (_Eulemur Mongoz_)! Mongoose lemurs are my favorite lemur species. The mongoose lemurs in my study were Carolina and Rico (NHE 1), and Maddie and Duggan (A-Wing).
 
 Here is a picture of Carolina (left) and Rico (right)
 
@@ -11,7 +11,7 @@ Here is a picture of Carolina (left) and Rico (right)
 
 ***
 
-Next, are the ring-tailed lemurs! The ring-tailed lemurs in my study were Sophia and Randy (NHE 2), and Sierra Mist and Licinius (NHE 8).
+Next, are the ring-tailed lemurs (_Lemur Catta_)! The ring-tailed lemurs in my study were Sophia and Randy (NHE 2), and Sierra Mist and Licinius (NHE 8).
 
 Here is a picture of Licinius
 
@@ -20,7 +20,7 @@ Here is a picture of Licinius
 
 ***
 
-Finally, are the Coquerel's sifakas! The sifaka in my study were Furia and Thrax (NHE 9) and Gisela and Rupert (NHE 6). Part way through my study, Gisela and Rupert got moved to live in an indoor enclosure.
+Finally, are the Coquerel's sifakas (_Propithecus Coquereli_)! The sifaka in my study were Furia and Thrax (NHE 9) and Gisela and Rupert (NHE 6). Part way through my study, Gisela and Rupert got moved to live in an indoor enclosure.
 
 Here is a picture of Furia (left) and Thrax (right)
 
