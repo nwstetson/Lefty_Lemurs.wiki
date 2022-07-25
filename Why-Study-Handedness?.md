@@ -1,0 +1,9 @@
+Are you a lefty or a righty? Handedness (otherwise known as “hand preference” or “hand dominance”) has been studied in the field of psychology for [over a century](https://sci-hub.se/https://www.science.org/doi/10.1126/science.ns-16.404.247), but we [still](https://www.nature.com/articles/s41598-018-37423-8) don’t really know how and why it exists. Why are most people right-handed? Why are some people left-handed? Why even have a dominant hand at all? 
+
+Humans are not the only species that exhibit handedness. Handedness has also been studied in other species like [dogs](https://www.nature.com/articles/srep31682), [monkeys](https://onlinelibrary.wiley.com/doi/full/10.1002/ajp.22901), and even [mice](https://www.sciencedirect.com/science/article/pii/S0166432820305064). While most humans ([about 90%](https://journals.sagepub.com/doi/pdf/10.1177/2398212818820513), in fact) are right-handed, [less than 60% of domestic dogs](https://sci-hub.se/https://www.science.org/doi/10.1126/science.ns-16.404.247), for instance, are right-handed (right-pawed?).
+
+While humans exhibit strong patterns of hand dominance, many other species don’t appear to exhibit much of a hand preference [cite]. Therefore, studying hand-dominance in other species may be able to help us uncover what it is about humans that makes them so strongly lateralized.
+
+Left-handedness is also associated with many unique traits. Musicians, athletes, autistic people, and people with depression are all more likely to be left-handed than the general population. How can that be?
+
+Lemurs are primates that evolved before humans and can give us a glimpse into what our ancestors may have been like. Therefore, but studying limb preference in lemurs, we can better understand the “why”, “how”, and “when”  handedness and its variation between individuals and populations evolved.
