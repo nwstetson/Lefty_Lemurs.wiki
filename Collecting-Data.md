@@ -1,4 +1,4 @@
-I collected data from the lemurs using continuous focal sampling. Each lemur was individually observed for 3 total hours. The observation hours were split into at least 2 separate days for each lemur.
+I collected data from the lemurs using continuous focal sampling. This means I observed each "focal" lemur individually, recording all relevant behaviors. Each lemur was individually observed for 3 total hours. The observation hours were split into at least 2 separate days for each lemur.
 
 I observed various behaviors that may be associated with limb preference, including grasping for food, grasping at a branch when locomoting, clasping hands, crossing legs, and bipedal locomotion. Here is the list of all the behaviors I observed (aka the ethogram):
 
