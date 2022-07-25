@@ -8,4 +8,4 @@
 
 [Analyzing Data to Find the Results!](https://github.com/kstets/Lefty_Lemurs/wiki/Analyzing-Data-to-Find-the-Results!)
 
-[Discussion](https://github.com/kstets/Lefty_Lemurs/wiki/Limitations)
+[Discussion](https://github.com/kstets/Lefty_Lemurs/wiki/Discussion)
