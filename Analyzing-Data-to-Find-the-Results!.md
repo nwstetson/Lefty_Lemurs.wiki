@@ -11,6 +11,7 @@ I had a hard time figuring out how to do all the statistics I wanted in RStudio,
 - Lemurs exhibit limb preference (p < 0.0001)
 - Species significantly affects which limb (left or right) the lemurs use (p = 0.0357)
 - Biological sex significantly affects which limb the lemurs use (p = 0.0212)
+- Age does not significantly affect which limb the lemurs use (p = 0.8056). All the lemurs I tested were adults, so this may be different if I had also included younger lemurs in the study.
 
 ***
 
