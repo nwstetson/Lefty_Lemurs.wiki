@@ -30,3 +30,7 @@ LF | Left foot | Individual uses left foot |  
 LH | Left hand | Individual uses left hand |  
 RF | Right foot | Individual uses right foot |  
 RH | Right hand | Individual uses right hand |  
+
+***
+
+After collecting the data, it's time to [analyze it](https://github.com/kstets/Lefty_Lemurs/wiki/Analyzing-Data-to-Find-the-Results!)!
