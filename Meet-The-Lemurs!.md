@@ -26,3 +26,7 @@ Here is a picture of Furia (left) and Thrax (right)
 
 <img src="https://user-images.githubusercontent.com/74690045/180519802-eb340199-c790-425d-9527-ec2ccbba460a.jpg" width="300">
 
+***
+
+Now, learn about how I [collected the data](https://github.com/kstets/Lefty_Lemurs/wiki/Collecting-the-Data)
+
