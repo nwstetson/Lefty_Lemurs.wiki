@@ -1,4 +1,4 @@
-My project consisted of 12 lemurs at the Duke Lemur Center (6 male, 6 female), evenly split among 3 species (_Propithecus Coquereli_, _Eulemur Mongoz_, and _Lemur Catta_). Because limb preference may be inherited, I selected lemurs that were not siblings, parent-child, or grandparent-grandchild.
+My project consisted of 12 lemurs at the Duke Lemur Center (6 male, 6 female), evenly split among 3 species (_Eulemur Mongoz_, _Lemur Catta_. _Propithecus Coquereli_). Because limb preference may be inherited, I selected lemurs that were not siblings, parent-child, or grandparent-grandchild.
 
 ***
 
