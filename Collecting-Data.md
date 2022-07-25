@@ -28,7 +28,3 @@ LF | Left foot | Individual uses left foot |  
 LH | Left hand | Individual uses left hand |  
 RF | Right foot | Individual uses right foot |  
 RH | Right hand | Individual uses right hand |  
-
-</div></b>
-
-The data were recorded by hand using a pen and notebook paper. All the data was inputted by hand into a spreadsheet on Google Sheets.
