@@ -23,4 +23,4 @@ Finally, are the Coquerel's sifakas (_Propithecus Coquereli_)! The sifaka in my 
 Here is a picture of Furia (left) and Thrax (right) 
 
 ***
-Now, learn about how I [collected the data](https://github.com/kstets/Lefty_Lemurs/wiki/Collecting-the-Data)
+Now, learn about how I [collected the data](https://github.com/kstets/Lefty_Lemurs/wiki/Collecting-the-Data).
