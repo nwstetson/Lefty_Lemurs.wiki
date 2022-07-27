@@ -1,6 +1,6 @@
 Once all the data were collected and put into a spreadsheet, the spreadsheet was converted into a .CSV file and uploaded to a statistics software called RStudio.
 
-You can look through the document of me cleaning and analyzing the data [here](https://github.com/kstets/Lefty_Lemurs/blob/main/LeftyLemurs.html)!
+You can look through the document of me cleaning and analyzing the data [here](https://github.com/kstets/Lefty_Lemurs/blob/main/LeftyLemurs.html) for more fun bonus content!
 
 Some of the data in my spreadsheet had to be removed. For example, sometimes I recorded behaviors not listed in my ethogram or forgot to record which limb the lemur used. I then decided to categorize the behaviors I observed into different "tasks" (for example, I grouped walking and leaping as "locomotion" tasks). I collected some data on foot use, but it was so little that it was excluded from most of my analyses. There were even some typos I made that I had to fix. The process of organizing and taking out unusable data is called "data cleaning". I cleaned up the data using both RStudio and Google Sheets until I finally got a shorter, more organized [spreadsheet](https://github.com/kstets/Lefty_Lemurs/blob/main/LeftyLemurs_Clean.csv) that was ready for analysis.
 
