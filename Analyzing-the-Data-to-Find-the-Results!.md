@@ -27,6 +27,8 @@ I had a hard time figuring out how to do all the statistics I wanted in RStudio,
 - Species significantly affects which limb (left or right) the lemurs use (p = 0.0357 for all data, p = 0.0100 for just grasping data)
 - Biological sex significantly affects which limb the lemurs use (p = 0.0212) when all data is included. When looking at just hand grasps, however, biological sex is not statistically significant (p = 0.4342).
 - Age does not significantly affect which limb the lemurs use (p = 0.8056 for all data, p = 0.4945 for just grasping data). All the lemurs I tested were adults, so the results may have been different if I had included younger lemurs in the study.
+- "Type" of grasping behavior (food-related, resting-related, and locomotion-related) was not statistically significant at predicting hand use (p = 0.5104)
+- Focal individual was a significant predictor of hand use for grasping (p = 0.0163)
 
 ***
 
