@@ -32,4 +32,4 @@ I had a hard time figuring out how to do all the statistics I wanted in RStudio,
 
 ***
 
-Overall, I think there is a lot I could have done differently with this project. Here is my [discussion](https://github.com/kstets/Lefty_Lemurs/wiki/Discussion) of what I got out of this project and what I would have done differently.
+Overall, I think this project gave me a lot of interesting information and made me think a lot about how it could be improved. Here is my [discussion](https://github.com/kstets/Lefty_Lemurs/wiki/Discussion) of what I got out of this project and what I would have done differently.
