@@ -21,7 +21,7 @@ Once the data were cleaned, I analyzed them in RStudio. This allowed me to make 
 
 ***
 
-I had a hard time figuring out how to do all the statistics I wanted in RStudio, so I also did some statistical tests in a software called JMP. Here is what I got out of that:
+I had a hard time figuring out how to do all the statistics I wanted in RStudio, so I also did some [statistical](https://github.com/kstets/Lefty_Lemurs/blob/main/HandGrasps%20-%20Fit%20Y%20by%20X%20of%20Side.jrp) [tests](https://github.com/kstets/Lefty_Lemurs/blob/main/LeftyLemurs_Clean%20-%20Fit%20Y%20by%20X%20of%20Side.jrp) in a software called JMP. Here is what I got out of that:
 
 - Right-hand use for grasping is more common (p < 0.001)
 - Species significantly affects which limb (left or right) the lemurs use (p = 0.0357 for all data, p = 0.0100 for just grasping data)
