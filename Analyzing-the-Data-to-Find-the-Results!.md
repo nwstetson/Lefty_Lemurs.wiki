@@ -19,16 +19,13 @@ Once the data were cleaned, I analyzed them in RStudio. This allowed me to make 
 
 <img src ="https://user-images.githubusercontent.com/74690045/180834220-7222af73-ef4b-43fc-bf57-89c6507c5f32.png" width="400">
 
+## But are these differences actually significant? How do I know they aren't caused by chance?
 ***
+I conducted 15 statistical tests in-total to see what factors were considered to be statistically significant for affecting hand use.
 
-I had a hard time figuring out how to do all the statistics I wanted in RStudio, so I also did some [statistical](https://github.com/kstets/Lefty_Lemurs/blob/main/HandGrasps%20-%20Fit%20Y%20by%20X%20of%20Side.jrp) [tests](https://github.com/kstets/Lefty_Lemurs/blob/main/LeftyLemurs_Clean%20-%20Fit%20Y%20by%20X%20of%20Side.jrp) in a software called JMP. Here is what I got out of that:
+The first 9 were g-tests trying to see if hand-preference is independent of animal. The tests were split by behavior and species.
 
-- Right-hand use for grasping is more common (p < 0.001)
-- Species significantly affects which limb (left or right) the lemurs use (p = 0.0357 for all data, p = 0.0100 for just grasping data)
-- Biological sex significantly affects which limb the lemurs use (p = 0.0212) when all data is included. When looking at just hand grasps, however, biological sex is not statistically significant (p = 0.4342).
-- Age does not significantly affect which limb the lemurs use (p = 0.8056 for all data, p = 0.4945 for just grasping data). All the lemurs I tested were adults, so the results may have been different if I had included younger lemurs in the study.
-- "Type" of grasping behavior (food-related, resting-related, and locomotion-related) was not statistically significant at predicting hand use (p = 0.5104)
-- Focal individual was a significant predictor of hand use for grasping (p = 0.0163)
+WORK IN-PROGRESS
 
 ***
 
