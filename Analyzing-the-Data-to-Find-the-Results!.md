@@ -25,6 +25,21 @@ I conducted 15 statistical tests in-total to see what factors were considered to
 
 The first 9 were g-tests trying to see if hand-preference is independent of animal. The tests were split by behavior and species.
 
+I found that focal individual was a significant predictor of hand preference, but only for feeding behaviors, and only for mongoose lemurs and ring-tailed lemurs. Here is all the data I collected:
+
+-###  Feeding-Related Behaviors
+- Sifaka: G = 6.1736, df = 3, p-value = 0.1035
+- Mongoz: G = 31.942, df = 3, p-value = 5.382e-07
+- Lcat: G = 52.989, df = 3, p-value = 1.844e-11
+-### Resting-Related Behaviors
+- Sifakas: G = 1.8954, df = 3, p-value = 0.5944
+- Mongoz: G = 0.45114, df = 3, p-value = 0.9295
+- Lcat: G = 0.47334, df = 3, p-value = 0.9247
+-### Locomotion-Related Behaviors
+- Sifakas: G = 4.7271, df = 3, p-value = 0.1929
+- Mongoz: G = 2.5685, df = 3, p-value = 0.463
+- Lcat: G = 6.2568, df = 3, p-value = 0.09976
+
 WORK IN-PROGRESS
 
 ***
