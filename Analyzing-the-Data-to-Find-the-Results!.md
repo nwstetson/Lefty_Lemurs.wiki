@@ -21,9 +21,9 @@ Once the data were cleaned, I analyzed them in RStudio. This allowed me to make 
 
 ## But are these differences actually significant? How do I know they aren't caused by chance?
 ***
-I conducted 15 statistical tests in-total to see what factors were considered to be statistically significant for affecting hand use.
+I conducted 15 statistical tests in total to see what factors were considered to be statistically significant for affecting hand use.
 
-The first 9 were g-tests trying to see if hand-preference is independent of animal. The tests were split by behavior and species.
+**The first 9 were g-tests trying to see if hand-preference is independent of animal**. The tests were split by behavior and species.
 
 I found that focal individual was a significant predictor of hand preference, but only for feeding behaviors, and only for mongoose lemurs and ring-tailed lemurs. Here are the results from the tests I conducted:
 
@@ -43,13 +43,13 @@ I found that focal individual was a significant predictor of hand preference, bu
 When the p-value is less than 0.05, that means the result was considered to be "statistically significant". In this case, the results were significant for feeding-related behaviors in mongoose lemurs and ring-tailed lemurs.
 
 
-The next thing I wanted to test was is hand preference was independent of biological sex. In order to do this, I conducted 3 Fisher's exact tests. The tests were split by species. Here are the results:
+**The next thing I wanted to test was if hand preference was independent of biological sex.** In order to do this, I conducted 3 Fisher's exact tests. The tests were split by species. Here are the results:
 
 - Coquerel's Sifakas: p-value = 1, 95 percent confidence interval = 0.5422522 1.8369859 = odds ratio 0.9975969
-- Mongoose Lemur: p-value = 0.1927,95 percent confidence interval = 0.7024164 5.1181251 = odds ratio 1.848276 
+- Mongoose Lemur: p-value = 0.1927, 95 percent confidence interval = 0.7024164 5.1181251 = odds ratio 1.848276 
 - Ring-Tailed Lemur: p-value = 0.8761, 95 percent confidence interval = 0.562976 2.115936 = odds ratio 1.08496 
 
-None of the p-values from these tests were under 0.05, so in this case, biological sex was not considered to be a statistically significant of hand preference.
+None of the p-values from these tests were under 0.05, so in this case, biological sex was not considered to be a statistically significant predictor of hand preference.
 
 The final set of tests I did were 3 G-tests to see if hand use is independent of species. I split this by behavior.
 
