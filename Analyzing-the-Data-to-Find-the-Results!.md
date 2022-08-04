@@ -25,22 +25,42 @@ I conducted 15 statistical tests in-total to see what factors were considered to
 
 The first 9 were g-tests trying to see if hand-preference is independent of animal. The tests were split by behavior and species.
 
-I found that focal individual was a significant predictor of hand preference, but only for feeding behaviors, and only for mongoose lemurs and ring-tailed lemurs. Here is all the data I collected:
+I found that focal individual was a significant predictor of hand preference, but only for feeding behaviors, and only for mongoose lemurs and ring-tailed lemurs. Here are the results from the tests I conducted:
 
--### Feeding-Related Behaviors
-- Sifaka: G = 6.1736, df = 3, p-value = 0.1035
-- Mongoz: G = 31.942, df = 3, p-value = 5.382e-07
-- Lcat: G = 52.989, df = 3, p-value = 1.844e-11
--### Resting-Related Behaviors
-- Sifakas: G = 1.8954, df = 3, p-value = 0.5944
-- Mongoz: G = 0.45114, df = 3, p-value = 0.9295
-- Lcat: G = 0.47334, df = 3, p-value = 0.9247
--### Locomotion-Related Behaviors
-- Sifakas: G = 4.7271, df = 3, p-value = 0.1929
-- Mongoz: G = 2.5685, df = 3, p-value = 0.463
-- Lcat: G = 6.2568, df = 3, p-value = 0.09976
+### Feeding-Related Behaviors
+- Coquerel's Sifakas: G = 6.1736, df = 3, p-value = 0.1035
+- Mongoose Lemur: G = 31.942, df = 3, **p-value = 5.382e-07**
+- Ring-Tailed Lemur: G = 52.989, df = 3, **p-value = 1.844e-11**
+### Resting-Related Behaviors
+- Coquerel's Sifakas: G = 1.8954, df = 3, p-value = 0.5944
+- Mongoose Lemur: G = 0.45114, df = 3, p-value = 0.9295
+- Ring-Tailed Lemur: G = 0.47334, df = 3, p-value = 0.9247
+### Locomotion-Related Behaviors
+- Coquerel's Sifakas: G = 4.7271, df = 3, p-value = 0.1929
+- Mongoose Lemur: G = 2.5685, df = 3, p-value = 0.463
+- Ring-Tailed Lemur: G = 6.2568, df = 3, p-value = 0.09976
 
-WORK IN-PROGRESS
+When the p-value is less than 0.05, that means the result was considered to be "statistically significant". In this case, the results were significant for feeding-related behaviors in mongoose lemurs and ring-tailed lemurs.
+
+
+The next thing I wanted to test was is hand preference was independent of biological sex. In order to do this, I conducted 3 Fisher's exact tests. The tests were split by species. Here are the results:
+
+- Coquerel's Sifakas: p-value = 1, 95 percent confidence interval = 0.5422522 1.8369859 = odds ratio 0.9975969
+- Mongoose Lemur: p-value = 0.1927,95 percent confidence interval = 0.7024164 5.1181251 = odds ratio 1.848276 
+- Ring-Tailed Lemur: p-value = 0.8761, 95 percent confidence interval = 0.562976 2.115936 = odds ratio 1.08496 
+
+None of the p-values from these tests were under 0.05, so in this case, biological sex was not considered to be a statistically significant of hand preference.
+
+The final set of tests I did were 3 G-tests to see if hand use is independent of species. I split this by behavior.
+
+### Feeding-Related Behaviors
+- G = 10.145, df = 5, p-value = 0.07124
+### Resting-Related Behaviors
+- G = 15.081, df = 5, **p-value = 0.01002**
+### Locomotion-Related Behaviors
+- G = 6.2932, df = 5, p-value = 0.2787
+
+The p-value was only less than 0.05 for resting-related behaviors, so this suggests that species is only a significant predictor of hand preference for resting-related behaviors.
 
 ***
 
