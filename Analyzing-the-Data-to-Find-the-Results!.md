@@ -27,7 +27,7 @@ The first 9 were g-tests trying to see if hand-preference is independent of anim
 
 I found that focal individual was a significant predictor of hand preference, but only for feeding behaviors, and only for mongoose lemurs and ring-tailed lemurs. Here is all the data I collected:
 
--###  Feeding-Related Behaviors
+-### Feeding-Related Behaviors
 - Sifaka: G = 6.1736, df = 3, p-value = 0.1035
 - Mongoz: G = 31.942, df = 3, p-value = 5.382e-07
 - Lcat: G = 52.989, df = 3, p-value = 1.844e-11
