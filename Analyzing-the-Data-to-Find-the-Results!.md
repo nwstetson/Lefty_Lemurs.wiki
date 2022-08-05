@@ -6,21 +6,21 @@ Some of the data in my spreadsheet had to be removed. For example, sometimes I r
 
 Once the data were cleaned, I analyzed them in RStudio. This allowed me to make some interesting graphs and perform statistical tests to see how likely it is that the results I got were just by chance. The data cleaning and analysis [document](https://github.com/kstets/Lefty_Lemurs/blob/main/LeftyLemurs.html) has everything I did, but here are some highlights:
 
-### Coquerel's sifakas grasp with the left hands more than ring-tailed and mongoose lemurs:  
+**Coquerel's sifakas grasp with the left hands more than ring-tailed and mongoose lemurs:**  
 
 <img src="https://user-images.githubusercontent.com/74690045/180833217-dcb10e12-5cd4-44b4-94c9-3575fbf15090.png" width="400">  
 
 
-### Male lemurs grasp more with their left hands than female lemurs: 
+**Male lemurs grasp more with their left hands than female lemurs:**
 
 <img src="https://user-images.githubusercontent.com/74690045/180832573-f1874432-e693-43c4-bddf-e627b4e74499.png" width="400">  
  
-### Individual lemurs varied with which hand they used more, and 10/12 (83%) used their right hand more often than their left hand. Randy (a male ring-tailed lemur, only grasped with his right hand when I observed him!). Thrax (a male sifaka) and Sophia (a female ring-tailed lemur) were the only lemurs that made more left-hand grasps than right-hand grasps:
+**Individual lemurs varied with which hand they used more, and 10/12 (83%) used their right hand more often than their left hand. Randy (a male ring-tailed lemur, only grasped with his right hand when I observed him!). Thrax (a male sifaka) and Sophia (a female ring-tailed lemur) were the only lemurs that made more left-hand grasps than right-hand grasps:**
 
 <img src ="https://user-images.githubusercontent.com/74690045/180834220-7222af73-ef4b-43fc-bf57-89c6507c5f32.png" width="400">
 
-## But are these differences actually significant? How do I know they aren't caused by chance?
-***
+**But are these differences actually significant? How do I know they aren't caused by chance?**
+
 I conducted 15 statistical tests in total to see what factors were considered to be statistically significant for affecting hand use.
 
 **The first 9 were g-tests trying to see if hand-preference is independent of animal**. The tests were split by behavior and species.
@@ -53,11 +53,11 @@ None of the p-values from these tests were under 0.05, so in this case, biologic
 
 The final set of tests I did were 3 G-tests to see if hand use is independent of species. I split this by behavior.
 
-### Feeding-Related Behaviors
+**Feeding-Related Behaviors**
 - G = 10.145, df = 5, p-value = 0.07124
-### Resting-Related Behaviors
+**Resting-Related Behaviors**
 - G = 15.081, df = 5, **p-value = 0.01002**
-### Locomotion-Related Behaviors
+**Locomotion-Related Behaviors**
 - G = 6.2932, df = 5, p-value = 0.2787
 
 The p-value was only less than 0.05 for resting-related behaviors, so this suggests that species is only a significant predictor of hand preference for resting-related behaviors.
