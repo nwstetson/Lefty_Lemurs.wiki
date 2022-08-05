@@ -9,5 +9,3 @@
 [**Analyzing the Data to Find the Results!**](https://github.com/kstets/Lefty_Lemurs/wiki/Analyzing-the-Data-to-Find-the-Results!)
 
 [**Discussion**](https://github.com/kstets/Lefty_Lemurs/wiki/Discussion)
-
-[**Poster!**](https://github.com/kstets/Lefty_Lemurs/wiki/Poster)
