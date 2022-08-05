@@ -19,7 +19,7 @@ Once the data were cleaned, I analyzed them in RStudio. This allowed me to make 
 
 <img src ="https://user-images.githubusercontent.com/74690045/180834220-7222af73-ef4b-43fc-bf57-89c6507c5f32.png" width="400">
 
-**But are these differences actually significant? How do I know they aren't caused by chance?**
+### But are these differences actually significant? How do I know they aren't caused by chance?
 
 I conducted 15 statistical tests in total to see what factors were considered to be statistically significant for affecting hand use.
 
