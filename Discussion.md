@@ -1,4 +1,4 @@
-## Thoughts About the Results
+# Thoughts About the Results
 
 **Individual:** When looking at all the data, Thrax and Sophia were the only lemurs that appeared to have a strong preference for using their left hand. Humans are mostly right-handed, so it could make sense that lemurs would also be this way, but there's [previous research](https://sci-hub.se/https://doi.org/10.1037/0735-7036.119.1.33) on lemurs where left-hand use was actually more common than right-hand use. However, the statistical analyses I conducted found that focal individual was only a significant predictor of hand use for eating-related behaviors, and only in mongoose and ring-tailed lemurs. I wonder if the reason why the data were not significant for resting and locomotion-relating behaviors is because I didn't collect as much data for them as I was able to get for eating-related behaviors.
 
