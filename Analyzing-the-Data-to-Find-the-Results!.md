@@ -27,15 +27,15 @@ I conducted 15 statistical tests in total to see what factors were considered to
 
 I found that focal individual was a significant predictor of hand preference, but only for feeding behaviors, and only for mongoose lemurs and ring-tailed lemurs. Here are the results from the tests I conducted:
 
-### Feeding-Related Behaviors
+**Feeding-Related Behaviors
 - Coquerel's Sifakas: G = 6.1736, df = 3, p-value = 0.1035
 - Mongoose Lemur: G = 31.942, df = 3, **p-value = 5.382e-07**
 - Ring-Tailed Lemur: G = 52.989, df = 3, **p-value = 1.844e-11**
-### Resting-Related Behaviors
+**Resting-Related Behaviors
 - Coquerel's Sifakas: G = 1.8954, df = 3, p-value = 0.5944
 - Mongoose Lemur: G = 0.45114, df = 3, p-value = 0.9295
 - Ring-Tailed Lemur: G = 0.47334, df = 3, p-value = 0.9247
-### Locomotion-Related Behaviors
+**Locomotion-Related Behaviors
 - Coquerel's Sifakas: G = 4.7271, df = 3, p-value = 0.1929
 - Mongoose Lemur: G = 2.5685, df = 3, p-value = 0.463
 - Ring-Tailed Lemur: G = 6.2568, df = 3, p-value = 0.09976
