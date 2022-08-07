@@ -12,4 +12,4 @@ Lemurs are primates that evolved before humans (branching off from the other pri
 
 ***
 
-Next, let's [meet the lemurs!](https://github.com/kstets/Lefty_Lemurs/wiki/Meet-The-Lemurs!)
+Next, let's [meet the lemurs!](https://github.com/nwstetson/Lefty_Lemurs/wiki/Meet-The-Lemurs!)
